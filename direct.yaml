@@ -48,7 +48,6 @@ payload:
   # ==========================================================
   - DOMAIN-SUFFIX,paypal.cn
   - DOMAIN-SUFFIX,spaceship.com
-  - DOMAIN-SUFFIX,imalexsuen.com
 
   # ==========================================================
   # 还有其它的要直连的
